@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "local.orbit.cpu",
+        "Name": "Orbit CPU",
+        "Description": "A luminous CPU HUD with a RAM warning ring. Click to hide the numbers.",
+        "Icon": "cpu",
+        "Version": "1.1.0",
+        "License": "MIT",
+        "Category": "System Information",
+        "Authors": [{ "Name": "Ali" }]
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": ["org.kde.plasma.systemmonitor"]
+}
