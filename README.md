@@ -2,11 +2,9 @@
 
 A transparent KDE Plasma 6 desktop widget that shows CPU and RAM usage in concentric rings. It reads KDE System Monitor sensors once a second and runs entirely inside Plasma.
 
-<p align="center">
-  <img src="preview.png" width="360" alt="Orbit CPU with cyan and violet rings showing sample readings of 47% CPU and 68% RAM">
-  <br>
-  <em>Shader preview with sample readings on a dark background</em>
-</p>
+| Plasma desktop screenshot | Preview with sample readings |
+|:---:|:---:|
+| [<img src="orbit-cpu-screenshot.png" width="360" alt="Orbit CPU on a forest wallpaper with percentages hidden">](orbit-cpu-screenshot.png) | [<img src="preview.png" width="360" alt="Orbit CPU showing 47% CPU and 68% RAM on a dark background">](preview.png) |
 
 ## Install
 
